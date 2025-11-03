@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços e Agendamento - El CocoLouco</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo-area">
+    <img src="logo.png" alt="Logo El CocoLouco" class="logo">
+    <h1>El CocoLouco</h1>
+  </div>
+  <nav class="nav-menu">
+    <ul>
+      <li><a href="./index.html">Início</a></li>
+      <li><a href="./servicos.html">Serviços e Agendamento</a></li>
+      <li><a href="./localizacao.html">Localização</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+    <section id="servicos" class="servicos container">
+      <h2>Nossos Serviços</h2>
+      <p class="section-intro">Do básico ao completo - temos o plano ideal para você e seu carro!</p>
+      <div class="card-container">
+        <div class="card">
+          <img src="lavagemsimples.jpg" alt="Lavagem Simples"> 
+          <h3>Lavagem Simples</h3>
+          <p>Remove a sujeira interna e externa. Perfeito para o dia a dia. Limpeza dos vidros e aspiração básica.</p>
+          <a href="#contato" class="card-btn">Agendar</a>
+        </div>
+        <div class="card">
+          <img src="unnamed.jpg" alt="Lavagem com Cera"> 
+          <h3>Lavagem com Cera</h3>
+          <p>Inclui a lavagem simples e a cera.</p>
+          <a href="#contato" class="card-btn">Agendar</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="schedule-form container">
+      <h2>Teletransporte-se para o Agendamento</h2>
+      <p>Preencha os dados abaixo e entraremos em contato via WhatsApp para confirmar seu horário e serviço.</p>
+      <form id="appointmentForm">
+        <div class="form-group">
+          <label for="name">Seu Nome Completo:</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Telefone (WhatsApp):</label>
+          <input type="tel" id="phone" name="phone" placeholder="(XX) XXXXX-XXXX" required>
+        </div>
+
+        <div class="form-group">
+          <label for="service">Escolha o Serviço:</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Selecione um Serviço</option>
+            <option value="padrao">Lavagem Simples</option>
+            <option value="brilho">Lavagem com Cera</option>
+          </select>
+        </div>
+
+        <div class="form-group half-width">
+          <label for="date">Data Desejada:</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+
+        <div class="form-group half-width">
+          <label for="time">Horário Desejado:</label>
+          <input type="time" id="time" name="time" min="08:00" max="17:00" required>
+        </div>
+
+        <button type="submit" class="submit-btn">Confirmar Agendamento</button>
+      </form>
+      <p class="disclaimer">
+        *Atenção: O agendamento só é confirmado após nosso contato via WhatsApp. <br>
+        Horário de funcionamento: 08:00h às 17:00h
+      </p>
+    </section>
+</main>
+
+<a href="https://wa.me/5531985865898" class="whatsapp-float" target="_blank" title="Fale conosco no WhatsApp">
+  <img src="whatsapp.png" alt="WhatsApp" />
+</a>
+
+<a href="https://www.instagram.com/bar_lavajatococolouco?igsh=MW1tcmZmMnUwenA5YQ==" class="instagram-float" target="_blank" title="Acompanhe nosso Instagram">
+  <img src="instagram.png" alt="Instagram" />
+</a>
+
+<footer>
+  <p>© 2025 El CocoLouco. Todos os direitos reservados.</p>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
